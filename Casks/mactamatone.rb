@@ -1,8 +1,8 @@
 cask "mactamatone" do
-  version "0.5.1"
-  sha256 "ee951f056f180bccfd75a379df1d9045a515326e96a16aa1b833ece1aa10215b"
+  version "0.5.2"
+  sha256 "4d898bc29cf4b83388c79bc2d7ef6e107f39b6584dcff200d9504aac8e166e19"
 
-  url "https://github.com/yurseria/mactamatone/releases/download/v0.5.1/Mactamatone_0.5.1_aarch64.dmg"
+  url "https://github.com/yurseria/mactamatone/releases/download/v0.5.2/Mactamatone_0.5.2_aarch64.dmg"
   name "Mactamatone"
   desc "Play an Otamatone using your MacBook lid angle"
   homepage "https://github.com/yurseria/mactamatone"
