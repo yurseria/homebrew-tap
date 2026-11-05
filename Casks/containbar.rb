@@ -1,8 +1,8 @@
 cask "containbar" do
-  version "0.6.1"
-  sha256 "fd46a196ddd693b985d9ccb31ff93ad20df46040354b2785e43c8cd6da8a93a5"
+  version "0.6.2"
+  sha256 "536eaa65dc57a248d9343bd6f161322ec49628800a658b99be067716c6085ddc"
 
-  url "https://github.com/yurseria/containbar/releases/download/v0.6.1/Docker.Tray_0.6.1_aarch64.dmg"
+  url "https://github.com/yurseria/containbar/releases/download/v0.6.2/Docker.Tray_0.6.2_aarch64.dmg"
   name "Containbar"
   desc "Manage Docker, Colima, and Apple containers from the menu bar"
   homepage "https://github.com/yurseria/containbar"
